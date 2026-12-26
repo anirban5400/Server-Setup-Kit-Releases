@@ -1,0 +1,21 @@
+SERVER SETUP KIT — PROPRIETARY SOFTWARE LICENSE
+
+Copyright (c) the Server Setup Kit owner. All rights reserved.
+
+This software and its source code are proprietary and confidential.
+No part of this codebase — including live copies running on a server,
+Docker images, bundles, or backups — may be copied, redistributed,
+published, open-sourced, modified, reverse engineered, or used for
+any other deployment without the written permission of the copyright
+owner and a valid license key issued by the owner.
+
+Each deployment (server) requires its own valid license key
+(SSK_LICENSE_KEY). A deployment without a valid license key is an
+unlicensed copy: the software locks its console and MCP access until
+a valid key is provided.
+
+Access to a running codebase on a server is restricted to the
+license holder only. Attempting to copy, export, or extract this
+codebase without authorization is prohibited and may be logged.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.

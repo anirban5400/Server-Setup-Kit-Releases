@@ -1,0 +1,8 @@
+*
+!.gitignore
+!README.md
+!install.sh
+!LICENSE
+!releases/
+!releases/SHA256SUMS
+!releases/server-setup-kit-*.tar.gz
